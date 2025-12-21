@@ -28,6 +28,7 @@ Patch3:         cudd-2.5.0-init.patch
 Patch4:         cudd-2.5.0-arch.patch
 %rename %{old_libcudd}
 
+BuildRequires:	make
 %description
 CUDD is a package for the manipulation of Binary Decision Diagrams
 (BDDs), Algebraic Decision Diagrams (ADDs) and Zero-suppressed
