@@ -3,7 +3,7 @@
 
 Name:           cudd
 Version:        2.5.0
-Release:        4
+Release:        5
 Summary:        CU Decision Diagram Package
 License:        BSD
 URL:            https://vlsi.colorado.edu/~fabio/CUDD/
@@ -44,11 +44,11 @@ Development headers and man pages for %{name}.
 
 %prep
 %setup -q
-%patch0
-%patch1
-%patch2
-%patch3
-%patch4
+%patch 0
+%patch 1
+%patch 2
+%patch 3
+%patch 4
 
 # Fix two doc files with DOS line endings
 for f in dddmp/README.*; do
